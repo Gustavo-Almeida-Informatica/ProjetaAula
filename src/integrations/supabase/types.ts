@@ -28,6 +28,7 @@ export type Database = {
           user_role: Database["public"]["Enums"]["user_role"]
           views_count: number
         }
+        ComputedFields: never
         Insert: {
           content: string
           created_at?: string
@@ -65,6 +66,7 @@ export type Database = {
           score: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -92,6 +94,7 @@ export type Database = {
           user_id: string
           user_name: string
         }
+        ComputedFields: never
         Insert: {
           content: string
           created_at?: string
@@ -125,6 +128,7 @@ export type Database = {
           post_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -153,6 +157,7 @@ export type Database = {
           user_id: string
           viewed_at: string
         }
+        ComputedFields: never
         Insert: {
           post_id: string
           user_id: string
@@ -176,6 +181,7 @@ export type Database = {
           phone: string | null
           role: Database["public"]["Enums"]["user_role"]
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           city?: string | null
@@ -207,6 +213,7 @@ export type Database = {
           user_name: string
           user_role: Database["public"]["Enums"]["user_role"]
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -233,6 +240,7 @@ export type Database = {
           question_id: string
           session_id: string
         }
+        ComputedFields: never
         Insert: {
           answered_at?: string | null
           is_correct?: boolean | null
@@ -266,6 +274,7 @@ export type Database = {
           id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           failed_at?: string | null
@@ -296,6 +305,7 @@ export type Database = {
           wpm: number
           wrong_words: number
         }
+        ComputedFields: never
         Insert: {
           accuracy?: number
           correct_words?: number
