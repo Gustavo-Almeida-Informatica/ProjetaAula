@@ -1,2 +1,2 @@
 # Project rules
-- Hardware and connector card images share ImageLightbox with Radix dialog accessibility, keyboard dismissal and focus restoration, keeping both viewers consistent.
+- Hardware and connector card images share ImageLightbox with Radix dialog accessibility, keyboard dismissal and focus restoration, keeping both viewers consistent.- Lógica Básica lives in src/features/logica (content typed by types.ts, safe Visualg interpreter without eval, sandboxed iframe for HTML/CSS); progress in logica_progress (own rows only), localStorage when signed out — keeps lessons data-driven and user progress private.
