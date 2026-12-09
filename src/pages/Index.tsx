@@ -6,6 +6,7 @@ import { Instagram, Mail } from "lucide-react";
 import { useMemo, useState } from "react";
 import { SearchBar } from "@/components/SearchBar";
 import { Seo } from "@/components/Seo";
+import { NewAddressNotice } from "@/components/NewAddressNotice";
 import { searchAll } from "@/lib/searchIndex";
 import gustavoImg from "@/assets/gustavo.jpg";
 import maxImg from "@/assets/max.jpg";
@@ -76,6 +77,7 @@ export default function Index() {
         description="Informática para todos, especialmente quem tem pouco acesso a cursos e materiais. Aprenda hardware, software, história, conectores e pratique com o quiz."
         path="/"
       />
+      <NewAddressNotice />
       {/* Hero */}
       <section className="container py-20 md:py-32 text-center relative">
         <motion.div
