@@ -12,7 +12,6 @@ import {
 } from "lucide-react";
 import { slugify } from "@/lib/slug";
 import { useScrollToItem } from "@/hooks/useScrollToItem";
-import LogicaHub from "@/features/logica/components/LogicaHub";
 
 const tabs = [
   { id: "windows", label: "Windows", icon: Monitor },
@@ -902,7 +901,7 @@ export const content: Record<string, ContentSection[]> = {
   ],
 };
 
-const COMING_SOON_TABS = ["drivers"];
+const COMING_SOON_TABS = ["drivers", "logica"];
 
 function ComingSoonBlock() {
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -990,7 +989,7 @@ export default function Software() {
   const hasResults =
     activeTab === "programas"
       ? filteredPrograms.length > 0
-      : isComingSoon || activeTab === "logica"
+      : isComingSoon
         ? true
         : filteredContent(content[activeTab]).length > 0;
 
@@ -1157,8 +1156,6 @@ export default function Software() {
                 </div>
               </div>
             </div>
-          ) : activeTab === "logica" ? (
-            <LogicaHub />
           ) : isComingSoon ? (
             <ComingSoonBlock />
           ) : (
